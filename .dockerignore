@@ -1,0 +1,13 @@
+node_modules
+dist
+.git
+.gitignore
+.env
+.env.local
+.DS_Store
+Dockerfile
+nginx.conf
+README.md
+task.md
+implementation_plan.md
+walkthrough.md
